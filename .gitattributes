@@ -1,0 +1,3 @@
+# Classify generated artifacts and bundled third-party code.
+terraform/environments/dev/terraform.tfstate linguist-generated
+terraform/environments/dev/terraform.tfstate.backup linguist-generated
